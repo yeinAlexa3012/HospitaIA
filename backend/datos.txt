@@ -1,0 +1,1035 @@
+Paciente: Paciente_001
+Edad: 68
+Diagnóstico: asma
+Síntomas: sibilancias, opresión en el pecho
+Historial: control irregular del tratamiento médico
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_002
+Edad: 43
+Diagnóstico: neumonía
+Síntomas: dolor torácico, tos
+Historial: paciente fumador desde hace 10 años
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_003
+Edad: 50
+Diagnóstico: neumonía
+Síntomas: escalofríos, fiebre
+Historial: ingreso reciente por urgencias
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_004
+Edad: 25
+Diagnóstico: neumonía
+Síntomas: escalofríos, fiebre
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 18 días
+Riesgo: alto
+---
+Paciente: Paciente_005
+Edad: 76
+Diagnóstico: asma
+Síntomas: tos, sibilancias, opresión en el pecho
+Historial: paciente fumador desde hace 10 años
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_006
+Edad: 49
+Diagnóstico: neumonía
+Síntomas: escalofríos, tos, fiebre
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 12 días
+Riesgo: medio
+---
+Paciente: Paciente_007
+Edad: 25
+Diagnóstico: hipertensión
+Síntomas: palpitaciones, dolor de cabeza
+Historial: antecedentes familiares de la enfermedad
+Reingreso: sí
+Tiempo_reingreso: 18 días
+Riesgo: medio
+---
+Paciente: Paciente_008
+Edad: 70
+Diagnóstico: neumonía
+Síntomas: dolor torácico, fiebre
+Historial: antecedentes familiares de la enfermedad
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_009
+Edad: 39
+Diagnóstico: diabetes tipo 2
+Síntomas: fatiga, sed excesiva
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 31 días
+Riesgo: alto
+---
+Paciente: Paciente_010
+Edad: 82
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, disnea, cansancio
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 7 días
+Riesgo: alto
+---
+Paciente: Paciente_011
+Edad: 33
+Diagnóstico: hipertensión
+Síntomas: mareo, palpitaciones, fatiga
+Historial: ingreso reciente por urgencias
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_012
+Edad: 18
+Diagnóstico: insuficiencia cardiaca
+Síntomas: disnea, cansancio
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 9 días
+Riesgo: alto
+---
+Paciente: Paciente_013
+Edad: 28
+Diagnóstico: asma
+Síntomas: sibilancias, dificultad respiratoria, opresión en el pecho
+Historial: paciente fumador desde hace 10 años
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_014
+Edad: 49
+Diagnóstico: hipertensión
+Síntomas: dolor de cabeza, palpitaciones
+Historial: seguimiento médico incompleto
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_015
+Edad: 46
+Diagnóstico: neumonía
+Síntomas: tos, fiebre, escalofríos
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 13 días
+Riesgo: medio
+---
+Paciente: Paciente_016
+Edad: 72
+Diagnóstico: asma
+Síntomas: tos, opresión en el pecho
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: bajo
+---
+Paciente: Paciente_017
+Edad: 38
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, edema, disnea
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 10 días
+Riesgo: alto
+---
+Paciente: Paciente_018
+Edad: 31
+Diagnóstico: neumonía
+Síntomas: fiebre, tos
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: alto
+---
+Paciente: Paciente_019
+Edad: 34
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, fatiga, disnea
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 9 días
+Riesgo: alto
+---
+Paciente: Paciente_020
+Edad: 58
+Diagnóstico: neumonía
+Síntomas: tos, dolor torácico, fiebre
+Historial: hospitalización previa por crisis aguda
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_021
+Edad: 64
+Diagnóstico: neumonía
+Síntomas: escalofríos, tos, dolor torácico
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 13 días
+Riesgo: medio
+---
+Paciente: Paciente_022
+Edad: 20
+Diagnóstico: asma
+Síntomas: tos, sibilancias
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 37 días
+Riesgo: bajo
+---
+Paciente: Paciente_023
+Edad: 83
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, disnea
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 12 días
+Riesgo: alto
+---
+Paciente: Paciente_024
+Edad: 47
+Diagnóstico: neumonía
+Síntomas: dolor torácico, escalofríos, fiebre
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 11 días
+Riesgo: medio
+---
+Paciente: Paciente_025
+Edad: 60
+Diagnóstico: asma
+Síntomas: opresión en el pecho, tos, dificultad respiratoria
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 34 días
+Riesgo: medio
+---
+Paciente: Paciente_026
+Edad: 62
+Diagnóstico: diabetes tipo 2
+Síntomas: glucosa elevada, visión borrosa, fatiga
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 24 días
+Riesgo: alto
+---
+Paciente: Paciente_027
+Edad: 19
+Diagnóstico: asma
+Síntomas: dificultad respiratoria, tos, opresión en el pecho
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 38 días
+Riesgo: bajo
+---
+Paciente: Paciente_028
+Edad: 29
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, disnea, cansancio
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 7 días
+Riesgo: alto
+---
+Paciente: Paciente_029
+Edad: 54
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, visión borrosa
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 28 días
+Riesgo: medio
+---
+Paciente: Paciente_030
+Edad: 35
+Diagnóstico: neumonía
+Síntomas: fiebre, tos, escalofríos
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 17 días
+Riesgo: medio
+---
+Paciente: Paciente_031
+Edad: 73
+Diagnóstico: hipertensión
+Síntomas: mareo, palpitaciones
+Historial: paciente fumador desde hace 10 años
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_032
+Edad: 80
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, fatiga, disnea
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 8 días
+Riesgo: alto
+---
+Paciente: Paciente_033
+Edad: 28
+Diagnóstico: asma
+Síntomas: tos, opresión en el pecho, dificultad respiratoria
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 39 días
+Riesgo: bajo
+---
+Paciente: Paciente_034
+Edad: 51
+Diagnóstico: diabetes tipo 2
+Síntomas: visión borrosa, sed excesiva, glucosa elevada
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 20 días
+Riesgo: alto
+---
+Paciente: Paciente_035
+Edad: 76
+Diagnóstico: hipertensión
+Síntomas: mareo, dolor de cabeza, fatiga
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 27 días
+Riesgo: medio
+---
+Paciente: Paciente_036
+Edad: 84
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, disnea, edema
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 12 días
+Riesgo: alto
+---
+Paciente: Paciente_037
+Edad: 65
+Diagnóstico: neumonía
+Síntomas: escalofríos, fiebre, tos
+Historial: control irregular del tratamiento médico
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_038
+Edad: 42
+Diagnóstico: diabetes tipo 2
+Síntomas: poliuria, fatiga
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 32 días
+Riesgo: alto
+---
+Paciente: Paciente_039
+Edad: 57
+Diagnóstico: neumonía
+Síntomas: escalofríos, fiebre, tos
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 19 días
+Riesgo: medio
+---
+Paciente: Paciente_040
+Edad: 29
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, glucosa elevada
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 20 días
+Riesgo: alto
+---
+Paciente: Paciente_041
+Edad: 31
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, cansancio, disnea
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 13 días
+Riesgo: alto
+---
+Paciente: Paciente_042
+Edad: 65
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, fatiga, cansancio
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 9 días
+Riesgo: alto
+---
+Paciente: Paciente_043
+Edad: 33
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, cansancio, edema
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 11 días
+Riesgo: alto
+---
+Paciente: Paciente_044
+Edad: 53
+Diagnóstico: hipertensión
+Síntomas: dolor de cabeza, palpitaciones
+Historial: antecedentes familiares de la enfermedad
+Reingreso: sí
+Tiempo_reingreso: 15 días
+Riesgo: medio
+---
+Paciente: Paciente_045
+Edad: 73
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, fatiga, poliuria
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 20 días
+Riesgo: medio
+---
+Paciente: Paciente_046
+Edad: 40
+Diagnóstico: neumonía
+Síntomas: tos, escalofríos
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 12 días
+Riesgo: medio
+---
+Paciente: Paciente_047
+Edad: 25
+Diagnóstico: insuficiencia cardiaca
+Síntomas: disnea, cansancio
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 13 días
+Riesgo: alto
+---
+Paciente: Paciente_048
+Edad: 67
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, disnea
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 10 días
+Riesgo: alto
+---
+Paciente: Paciente_049
+Edad: 84
+Diagnóstico: hipertensión
+Síntomas: dolor de cabeza, visión borrosa
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 15 días
+Riesgo: medio
+---
+Paciente: Paciente_050
+Edad: 80
+Diagnóstico: asma
+Síntomas: tos, opresión en el pecho, sibilancias
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 28 días
+Riesgo: bajo
+---
+Paciente: Paciente_051
+Edad: 77
+Diagnóstico: neumonía
+Síntomas: dolor torácico, fiebre, tos
+Historial: seguimiento médico incompleto
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: alto
+---
+Paciente: Paciente_052
+Edad: 45
+Diagnóstico: asma
+Síntomas: sibilancias, dificultad respiratoria
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 37 días
+Riesgo: bajo
+---
+Paciente: Paciente_053
+Edad: 78
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, fatiga
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 10 días
+Riesgo: alto
+---
+Paciente: Paciente_054
+Edad: 34
+Diagnóstico: asma
+Síntomas: sibilancias, tos, opresión en el pecho
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 31 días
+Riesgo: medio
+---
+Paciente: Paciente_055
+Edad: 85
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, visión borrosa
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 31 días
+Riesgo: alto
+---
+Paciente: Paciente_056
+Edad: 83
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, fatiga, disnea
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 7 días
+Riesgo: alto
+---
+Paciente: Paciente_057
+Edad: 83
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, disnea
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 12 días
+Riesgo: alto
+---
+Paciente: Paciente_058
+Edad: 58
+Diagnóstico: asma
+Síntomas: tos, opresión en el pecho, sibilancias
+Historial: antecedentes familiares de la enfermedad
+Reingreso: sí
+Tiempo_reingreso: 33 días
+Riesgo: bajo
+---
+Paciente: Paciente_059
+Edad: 70
+Diagnóstico: asma
+Síntomas: dificultad respiratoria, tos
+Historial: control adecuado pero con recaídas
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: bajo
+---
+Paciente: Paciente_060
+Edad: 78
+Diagnóstico: neumonía
+Síntomas: dolor torácico, escalofríos
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 20 días
+Riesgo: medio
+---
+Paciente: Paciente_061
+Edad: 31
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, edema
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 11 días
+Riesgo: alto
+---
+Paciente: Paciente_062
+Edad: 84
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, disnea
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_063
+Edad: 32
+Diagnóstico: neumonía
+Síntomas: escalofríos, dolor torácico
+Historial: antecedentes familiares de la enfermedad
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_064
+Edad: 28
+Diagnóstico: neumonía
+Síntomas: dolor torácico, tos, escalofríos
+Historial: abandono del tratamiento farmacológico
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: alto
+---
+Paciente: Paciente_065
+Edad: 42
+Diagnóstico: neumonía
+Síntomas: tos, fiebre
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: medio
+---
+Paciente: Paciente_066
+Edad: 81
+Diagnóstico: hipertensión
+Síntomas: dolor de cabeza, palpitaciones
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 22 días
+Riesgo: medio
+---
+Paciente: Paciente_067
+Edad: 36
+Diagnóstico: neumonía
+Síntomas: escalofríos, dolor torácico, tos
+Historial: antecedentes familiares de la enfermedad
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: medio
+---
+Paciente: Paciente_068
+Edad: 29
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, edema, disnea
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_069
+Edad: 34
+Diagnóstico: asma
+Síntomas: opresión en el pecho, dificultad respiratoria
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 40 días
+Riesgo: medio
+---
+Paciente: Paciente_070
+Edad: 62
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, edema
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_071
+Edad: 42
+Diagnóstico: insuficiencia cardiaca
+Síntomas: edema, disnea, cansancio
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_072
+Edad: 41
+Diagnóstico: asma
+Síntomas: dificultad respiratoria, opresión en el pecho
+Historial: ingreso reciente por urgencias
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: bajo
+---
+Paciente: Paciente_073
+Edad: 58
+Diagnóstico: hipertensión
+Síntomas: mareo, visión borrosa, palpitaciones
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 15 días
+Riesgo: medio
+---
+Paciente: Paciente_074
+Edad: 80
+Diagnóstico: diabetes tipo 2
+Síntomas: visión borrosa, fatiga, poliuria
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 24 días
+Riesgo: alto
+---
+Paciente: Paciente_075
+Edad: 55
+Diagnóstico: insuficiencia cardiaca
+Síntomas: disnea, edema, fatiga
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 8 días
+Riesgo: alto
+---
+Paciente: Paciente_076
+Edad: 59
+Diagnóstico: diabetes tipo 2
+Síntomas: visión borrosa, sed excesiva
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 32 días
+Riesgo: alto
+---
+Paciente: Paciente_077
+Edad: 18
+Diagnóstico: neumonía
+Síntomas: dolor torácico, tos
+Historial: antecedentes familiares de la enfermedad
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: alto
+---
+Paciente: Paciente_078
+Edad: 85
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, disnea
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 11 días
+Riesgo: alto
+---
+Paciente: Paciente_079
+Edad: 46
+Diagnóstico: asma
+Síntomas: dificultad respiratoria, sibilancias, opresión en el pecho
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 36 días
+Riesgo: bajo
+---
+Paciente: Paciente_080
+Edad: 18
+Diagnóstico: diabetes tipo 2
+Síntomas: visión borrosa, sed excesiva
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 24 días
+Riesgo: medio
+---
+Paciente: Paciente_081
+Edad: 34
+Diagnóstico: diabetes tipo 2
+Síntomas: glucosa elevada, sed excesiva
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 26 días
+Riesgo: medio
+---
+Paciente: Paciente_082
+Edad: 70
+Diagnóstico: diabetes tipo 2
+Síntomas: fatiga, poliuria
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 25 días
+Riesgo: medio
+---
+Paciente: Paciente_083
+Edad: 80
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, visión borrosa
+Historial: antecedentes familiares de la enfermedad
+Reingreso: sí
+Tiempo_reingreso: 20 días
+Riesgo: alto
+---
+Paciente: Paciente_084
+Edad: 69
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, disnea
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_085
+Edad: 37
+Diagnóstico: neumonía
+Síntomas: escalofríos, tos, dolor torácico
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: sí
+Tiempo_reingreso: 19 días
+Riesgo: medio
+---
+Paciente: Paciente_086
+Edad: 56
+Diagnóstico: hipertensión
+Síntomas: dolor de cabeza, palpitaciones
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 23 días
+Riesgo: medio
+---
+Paciente: Paciente_087
+Edad: 80
+Diagnóstico: diabetes tipo 2
+Síntomas: glucosa elevada, fatiga
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 35 días
+Riesgo: alto
+---
+Paciente: Paciente_088
+Edad: 61
+Diagnóstico: neumonía
+Síntomas: fiebre, dolor torácico, tos
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 13 días
+Riesgo: alto
+---
+Paciente: Paciente_089
+Edad: 61
+Diagnóstico: insuficiencia cardiaca
+Síntomas: disnea, fatiga
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 8 días
+Riesgo: alto
+---
+Paciente: Paciente_090
+Edad: 66
+Diagnóstico: diabetes tipo 2
+Síntomas: visión borrosa, sed excesiva
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 26 días
+Riesgo: alto
+---
+Paciente: Paciente_091
+Edad: 69
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, edema, cansancio
+Historial: hospitalización previa por crisis aguda
+Reingreso: sí
+Tiempo_reingreso: 12 días
+Riesgo: alto
+---
+Paciente: Paciente_092
+Edad: 21
+Diagnóstico: insuficiencia cardiaca
+Síntomas: disnea, edema, fatiga
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 9 días
+Riesgo: alto
+---
+Paciente: Paciente_093
+Edad: 42
+Diagnóstico: neumonía
+Síntomas: fiebre, escalofríos
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 10 días
+Riesgo: alto
+---
+Paciente: Paciente_094
+Edad: 73
+Diagnóstico: hipertensión
+Síntomas: visión borrosa, mareo
+Historial: antecedentes de enfermedades crónicas múltiples
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_095
+Edad: 69
+Diagnóstico: asma
+Síntomas: tos, sibilancias, dificultad respiratoria
+Historial: paciente fumador desde hace 10 años
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: bajo
+---
+Paciente: Paciente_096
+Edad: 63
+Diagnóstico: hipertensión
+Síntomas: fatiga, palpitaciones, dolor de cabeza
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_097
+Edad: 49
+Diagnóstico: asma
+Síntomas: dificultad respiratoria, sibilancias
+Historial: seguimiento médico incompleto
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: bajo
+---
+Paciente: Paciente_098
+Edad: 77
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, fatiga, visión borrosa
+Historial: ingreso reciente por urgencias
+Reingreso: sí
+Tiempo_reingreso: 31 días
+Riesgo: alto
+---
+Paciente: Paciente_099
+Edad: 34
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, disnea, cansancio
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 11 días
+Riesgo: alto
+---
+Paciente: Paciente_100
+Edad: 84
+Diagnóstico: asma
+Síntomas: sibilancias, dificultad respiratoria, opresión en el pecho
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 34 días
+Riesgo: bajo
+---
+Paciente: Paciente_101
+Edad: 29
+Diagnóstico: hipertensión
+Síntomas: visión borrosa, fatiga, palpitaciones
+Historial: ingreso reciente por urgencias
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_102
+Edad: 47
+Diagnóstico: diabetes tipo 2
+Síntomas: poliuria, visión borrosa, sed excesiva
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 32 días
+Riesgo: alto
+---
+Paciente: Paciente_103
+Edad: 83
+Diagnóstico: asma
+Síntomas: tos, dificultad respiratoria, opresión en el pecho
+Historial: antecedentes familiares de la enfermedad
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: bajo
+---
+Paciente: Paciente_104
+Edad: 22
+Diagnóstico: neumonía
+Síntomas: tos, dolor torácico, escalofríos
+Historial: control irregular del tratamiento médico
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_105
+Edad: 79
+Diagnóstico: diabetes tipo 2
+Síntomas: sed excesiva, fatiga
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 30 días
+Riesgo: alto
+---
+Paciente: Paciente_106
+Edad: 83
+Diagnóstico: hipertensión
+Síntomas: dolor de cabeza, palpitaciones
+Historial: abandono del tratamiento farmacológico
+Reingreso: sí
+Tiempo_reingreso: 25 días
+Riesgo: medio
+---
+Paciente: Paciente_107
+Edad: 54
+Diagnóstico: insuficiencia cardiaca
+Síntomas: fatiga, edema, disnea
+Historial: paciente fumador desde hace 10 años
+Reingreso: sí
+Tiempo_reingreso: 8 días
+Riesgo: alto
+---
+Paciente: Paciente_108
+Edad: 57
+Diagnóstico: asma
+Síntomas: sibilancias, dificultad respiratoria, tos
+Historial: control irregular del tratamiento médico
+Reingreso: sí
+Tiempo_reingreso: 28 días
+Riesgo: medio
+---
+Paciente: Paciente_109
+Edad: 82
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, fatiga
+Historial: seguimiento médico incompleto
+Reingreso: sí
+Tiempo_reingreso: 11 días
+Riesgo: alto
+---
+Paciente: Paciente_110
+Edad: 43
+Diagnóstico: hipertensión
+Síntomas: fatiga, visión borrosa
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: medio
+---
+Paciente: Paciente_111
+Edad: 73
+Diagnóstico: neumonía
+Síntomas: fiebre, escalofríos, tos
+Historial: paciente fumador desde hace 10 años
+Reingreso: no
+Tiempo_reingreso: no aplica
+Riesgo: alto
+---
+Paciente: Paciente_112
+Edad: 54
+Diagnóstico: neumonía
+Síntomas: fiebre, escalofríos
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: medio
+---
+Paciente: Paciente_113
+Edad: 25
+Diagnóstico: insuficiencia cardiaca
+Síntomas: disnea, edema
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 14 días
+Riesgo: alto
+---
+Paciente: Paciente_114
+Edad: 23
+Diagnóstico: hipertensión
+Síntomas: palpitaciones, fatiga
+Historial: control adecuado pero con recaídas
+Reingreso: sí
+Tiempo_reingreso: 16 días
+Riesgo: medio
+---
+Paciente: Paciente_115
+Edad: 66
+Diagnóstico: insuficiencia cardiaca
+Síntomas: cansancio, fatiga
+Historial: hospitalizado hace 1 mes por complicaciones
+Reingreso: sí
+Tiempo_reingreso: 9 días
+Riesgo: alto
+---
